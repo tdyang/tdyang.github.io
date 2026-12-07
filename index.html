@@ -101,7 +101,7 @@
         <div class="x-body">
           <div class="x-kicker">Motion planning · Simulation · RBE 550</div>
           <h3>Court Vision — a ball-dribbling mobile robot</h3>
-          <div class="x-sub">WPI · Aug – Dec 2026 · with Rudy Arsenault</div>
+          <div class="x-sub">WPI · Aug – Dec 2026 · with a teammate</div>
           <p>A mobile robot dribbles a ball with a paddle through a 6 × 3 m course of crates, pillars and walls, some of them moving. At every contact the planner chooses where the ball lands next and where the chassis goes, so the ball, arm and chassis all stay clear.</p>
           
           <div class="x-stats"><div><div class="x-stat-num">25 vs 7</div><div class="x-stat-label">of 60 courses solved, with vs without bounce redirection</div></div><div><div class="x-stat-num">27 / 30</div><div class="x-stat-label">courses solved by the live replanner</div></div><div><div class="x-stat-num">119 ms</div><div class="x-stat-label">replan time</div></div></div>
@@ -146,7 +146,7 @@
         <div class="x-body">
           <div class="x-kicker">Legged robotics · Kinematics · RBE 521</div>
           <h3>Argus — a 20-legged icosahedral robot</h3>
-          <div class="x-sub">WPI · Jun – Aug 2026 · team of three with Jacob Lambert and Palanivel Sathiya Moorthy</div>
+          <div class="x-sub">WPI · Jun – Aug 2026 · team of three</div>
           <p>A kinematic, dynamic-isotropy, gait, and stability analysis of Argus, a robot with 20 legs arranged on a regular icosahedral frame. The question: how uniformly can it accelerate its body in every direction compared with a quadruped?</p>
           
           <div class="x-stats"><div><div class="x-stat-num">0.914</div><div class="x-stat-label">isotropy index, Argus</div></div><div><div class="x-stat-num">0.851</div><div class="x-stat-label">12-leg variant</div></div><div><div class="x-stat-num">0.51</div><div class="x-stat-label">quadruped</div></div></div>
@@ -180,6 +180,18 @@
     <span>Tracy Yang · Robotics Engineering · WPI BS '25 / MS '27</span>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script>
+/* clip switcher (inline so it works even if main.js is cached) */
+document.addEventListener('click',function(e){
+  var btn=e.target.closest&&e.target.closest('.x-clips button[data-src]'); if(!btn) return;
+  var group=btn.parentNode, video=document.getElementById(group.getAttribute('data-clips')); if(!video) return;
+  Array.prototype.forEach.call(group.querySelectorAll('button'),function(b){b.setAttribute('aria-pressed',String(b===btn));});
+  video.pause(); video.innerHTML=''; video.removeAttribute('src');
+  video.setAttribute('poster',btn.getAttribute('data-poster')||'');
+  var s=document.createElement('source'); s.src=btn.getAttribute('data-src'); s.type='video/mp4'; video.appendChild(s);
+  video.load(); var p=video.play(); if(p&&p.catch) p.catch(function(){});
+});
+</script>
+<script src="js/main.js?v=2"></script>
 </body>
 </html>

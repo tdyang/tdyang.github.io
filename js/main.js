@@ -68,17 +68,3 @@ document.querySelectorAll('[data-acc]').forEach((toggle) => {
     toggle.setAttribute('aria-expanded', String(!open));
   });
 });
-
-// Project clip switcher (Court Vision): swaps the video source and poster
-document.querySelectorAll('[data-clips]').forEach((group) => {
-  const video = document.getElementById(group.getAttribute('data-clips'));
-  if (!video) return;
-  const buttons = Array.from(group.querySelectorAll('button[data-src]'));
-  buttons.forEach((btn) => btn.addEventListener('click', () => {
-    buttons.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
-    video.poster = btn.getAttribute('data-poster') || '';
-    video.src = btn.getAttribute('data-src');
-    video.load();
-    video.play().catch(() => {});
-  }));
-});
