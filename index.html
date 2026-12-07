@@ -5,30 +5,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light only">
   <title>Tracy Yang — Robotics Engineer</title>
+  <meta name="description" content="Robotics engineer: embedded systems, autonomous robotics, and industrial automation. WPI BS 2025 / MS 2027.">
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/redesign.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 </head>
 <body>
-
   <nav>
+    <a class="nav-name" href="index.html">Tracy Yang</a>
     <ul>
       <li><a href="index.html" class="active">Home</a></li>
-      <li><a href="coursework.html">Coursework</a></li>
       <li><a href="projects.html">Projects</a></li>
+      <li><a href="coursework.html">Coursework</a></li>
       <li><a href="resume.html">Resume</a></li>
     </ul>
   </nav>
 
   <main class="home">
 
-    <!-- HERO -->
     <section class="home-hero">
       <div class="home-hero-top">
         <div class="home-hero-text">
           <div class="eyebrow">BS '25 / MS '27 · Robotics Engineering · WPI</div>
           <h1 class="home-h1">Tracy Duchia Yang</h1>
-          <p class="home-lede">Bridging robotics research with deployable automation — building complex systems into reliable, adaptive, modular solutions.</p>
+          <p class="home-lede">Robotics engineer building embedded, autonomous, and automated systems — from FPGA firmware and custom PCBs to AI-driven inspection and AMR fleets.</p>
         </div>
         <div class="home-hero-media">
           <img src="media/portrait/graduation.jpeg" alt="Tracy Yang at WPI graduation">
@@ -36,118 +37,143 @@
       </div>
       <div class="home-cta-row">
         <a href="projects.html" class="home-btn home-btn-primary">View projects ↓</a>
-        <a href="resume/TYang_Resume_Robotics_Mar_2026.pdf" download class="home-btn home-btn-secondary">Download resume ↓</a>
+        <a href="resume/Tracy_Duchia_Yang_Resume.pdf" target="_blank" rel="noopener" class="home-btn home-btn-secondary">Open resume (PDF) ↗</a>
       </div>
     </section>
 
-    <!-- EXPERIENCE HEADER -->
-    <div class="home-section-header">
-      <h2>Experience</h2>
-    </div>
+  <div class="x-wrap">
 
-    <!-- EXPERIENCE -->
-    <div class="home-experience fade-in">
-      <h3>Embedded Design Engineer</h3>
-      <div class="home-experience-company">Meniscense — Medical Robotics Startup · May 2024 – Nov 2025</div>
-      <p>FPGA pipelines and CAN-bus multi-master control.</p>
-    </div>
-
-    <!-- SELECTED WORK HEADER -->
-    <div class="home-section-header">
-      <h2>Selected work</h2>
-    </div>
-
-    <!-- FLAGSHIP: SMAC 6.0 -->
-    <a class="home-flagship fade-in" href="projects.html#smac">
-      <div class="home-flagship-media">
-        <span class="home-demo-badge">▶ Demo loop</span>
-        <video autoplay muted loop playsinline preload="metadata" poster="media/smac/SMAC_6.0_Image.png">
-          <source src="media/smac/DIAG%20PYRAMID%20DONE%20WOOOOOOOOO.webm" type="video/webm">
-          <source src="media/smac/DIAG%20PYRAMID%20DONE%20WOOOOOOOOO.mp4" type="video/mp4">
-        </video>
+    <div class="x-head"><h2>Experience</h2><span>Industry</span></div>
+    <div class="x-now">
+      <div class="x-now-card fade-in">
+        <div class="x-when">Oct 2026 – present</div>
+        <h3>Manufacturing Automation Engineer II</h3>
+        <div class="x-where">Jabil Healthcare · Flat Rock, NC</div>
+        <ul>
+          <li>Trained AI models to detect flashes and drops in molded components for automated visual inspection, completing an inspection in <strong>30 minutes</strong> versus two technicians reviewing 30 minutes each.</li>
+          <li>Coordinating a 3-robot AMR fleet and improving error recovery; created program flow charts and standardized program names, variables, and states.</li>
+          <li>Supporting planning for a plant expansion to 10+ AMRs moving work-in-progress and finished goods.</li>
+        </ul>
       </div>
-      <div class="home-flagship-text">
-        <div class="home-flagship-kicker">Multi-robot · Swarm · Embedded — 2024–25</div>
-        <h3>SMAC 6.0 — Symbiotic Multi-Agent Construction</h3>
-        <p>Two 5-DOF inchworm robots build structures in tandem using stigmergy — information embedded in smart blocks drives decentralized decisions with no central controller.</p>
-        <div class="home-stats">
-          <div>
-            <div class="home-stat-num">25%</div>
-            <div class="home-stat-label">fewer failures</div>
-          </div>
-          <div>
-            <div class="home-stat-num">10+</div>
-            <div class="home-stat-label">cooperative agents</div>
-          </div>
+      <div class="x-now-card fade-in">
+        <div class="x-when">May 2024 – Nov 2025</div>
+        <h3>Embedded Design Engineer</h3>
+        <div class="x-where">Meniscense (medical robotics startup) · Hudson, MA</div>
+        <ul>
+          <li>Automated FPGA build pipelines on a custom Zynq motherboard, cutting builds from <strong>5+ hours</strong> with manual intervention to <strong>1–2 hours</strong> with automated reports and robust retries.</li>
+          <li>Designed firmware and software interfaces for FPGA control boards and multi-axis motor controllers with deterministic SPI/I2C.</li>
+          <li>Designed a distributed CAN bus architecture coordinating four robotic axes, and re-engineered the I2C memory map.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="x-head"><h2>Selected work</h2><span><a href="projects.html" style="color:inherit">All projects →</a></span></div>
+      <article class="x-feature" id="thesis" >
+        <div class="x-media x-art"><span class="x-badge">In progress</span><svg viewBox="0 0 300 170" aria-label="Abstract diagram of connected cubes" role="img">
+  <g stroke="#b8a9d9" stroke-width="2" fill="none" opacity=".8">
+    <path d="M70 55H150M150 55H230M70 115H150M150 115H230M70 55V115M150 55V115M230 55V115"/>
+  </g>
+  <g fill="#ede9f8">
+    <rect x="48" y="33" width="44" height="44" rx="9"/><rect x="128" y="33" width="44" height="44" rx="9" fill="#b8a9d9"/>
+    <rect x="208" y="33" width="44" height="44" rx="9"/><rect x="48" y="93" width="44" height="44" rx="9" fill="#b8a9d9"/>
+    <rect x="128" y="93" width="44" height="44" rx="9" fill="#ede9f8"/><rect x="208" y="93" width="44" height="44" rx="9" fill="#b8a9d9"/>
+  </g>
+  <g fill="#3d2b6e"><circle cx="70" cy="55" r="4"/><circle cx="150" cy="55" r="4"/><circle cx="230" cy="55" r="4"/>
+  <circle cx="70" cy="115" r="4"/><circle cx="150" cy="115" r="4"/><circle cx="230" cy="115" r="4"/></g>
+</svg></div>
+        <div class="x-body">
+          <div class="x-kicker">Master’s thesis · Hardware · Distributed systems</div>
+          <h3>A Tangible Interface for Multi-Human Swarm Construction</h3>
+          <div class="x-sub">WPI · Aug 2026 – present · in progress</div>
+          <p>Sensor-equipped, magnetically connected cubes that people arrange by hand to describe a structure. The cubes sense their neighbors and agree on the shape with no central controller, then hand a 3D block-coordinate list to an unmodified SMAC swarm that builds it.</p>
+          
+          
+          <div class="x-tags"><span>Custom PCBs</span><span>Embedded firmware</span><span>Distributed protocols</span><span>Fault injection</span></div>
+          <div class="x-links"><a href="projects.html#thesis">Details ↗</a></div>
         </div>
-        <div class="home-tags">
-          <span>Python</span><span>ROS</span><span>Ursina</span><span>SolidWorks</span>
+      </article>
+      <article class="x-feature flip" id="court-vision" >
+        <div>
+          <div class="x-media"><span class="x-badge">Simulation</span>
+            <video id="cv-video" autoplay muted loop playsinline preload="metadata" poster="media/court-vision/live-poster.jpg"><source src="media/court-vision/court-vision-live.mp4" type="video/mp4"></video></div>
+          <div class="x-clips" data-clips="cv-video"><button type="button" aria-pressed="true" data-src="media/court-vision/court-vision-live.mp4" data-poster="media/court-vision/live-poster.jpg">Live planner · roaming obstacles</button><button type="button" aria-pressed="false" data-src="media/court-vision/court-vision-offline.mp4" data-poster="media/court-vision/offline-poster.jpg">Offline planner · oscillating obstacles</button><button type="button" aria-pressed="false" data-src="media/court-vision/court-vision-hills.mp4" data-poster="media/court-vision/hills-poster.jpg">Live planner · rolling hills</button></div>
         </div>
-      </div>
-    </a>
+        <div class="x-body">
+          <div class="x-kicker">Motion planning · Simulation · RBE 550</div>
+          <h3>Court Vision — a ball-dribbling mobile robot</h3>
+          <div class="x-sub">WPI · Aug – Dec 2026 · with Rudy Arsenault</div>
+          <p>A mobile robot dribbles a ball with a paddle through a 6 × 3 m course of crates, pillars and walls, some of them moving. At every contact the planner chooses where the ball lands next and where the chassis goes, so the ball, arm and chassis all stay clear.</p>
+          
+          <div class="x-stats"><div><div class="x-stat-num">25 vs 7</div><div class="x-stat-label">of 60 courses solved, with vs without bounce redirection</div></div><div><div class="x-stat-num">27 / 30</div><div class="x-stat-label">courses solved by the live replanner</div></div><div><div class="x-stat-num">119 ms</div><div class="x-stat-label">replan time</div></div></div>
+          <div class="x-tags"><span>Python</span><span>PyBullet</span><span>Hybrid A*</span><span>D* Lite</span><span>Dynamic window</span></div>
+          <div class="x-links"><a href="projects.html#court-vision">Details ↗</a></div>
+        </div>
+      </article>
+      <article class="x-feature" id="barista" >
+        <div class="x-media"><span class="x-badge">Simulation · 4× speed</span>
+          <video autoplay muted loop playsinline preload="metadata" poster="media/barista/barista-poster.jpg"><source src="media/barista/barista-demo.mp4" type="video/mp4"></video></div>
+        <div class="x-body">
+          <div class="x-kicker">Manipulation · ROS 2 · Gazebo · RBE 501</div>
+          <h3>Barista Robot — pick, pour, serve</h3>
+          <div class="x-sub">WPI · 2026 · UR5 in simulation</div>
+          <p>A simulated UR5 barista in ROS 2 Jazzy and Gazebo: it picks up a mug, places it on a scale, pours from a pitcher to a target mass, returns the pitcher, and serves the mug. The question: how does a controller cope when the payload loses mass and shifts as it pours?</p>
+          
+          <div class="x-stats"><div><div class="x-stat-num">≤ 2 g</div><div class="x-stat-label">weighing error at every hand-off, wrist sensor and scale</div></div><div><div class="x-stat-num">98%</div><div class="x-stat-label">max reduction in wrist tracking error with the true payload mass</div></div><div><div class="x-stat-num">29.7 g</div><div class="x-stat-label">spill isolated from the sensor difference</div></div></div>
+          <div class="x-tags"><span>ROS 2 Jazzy</span><span>Gazebo</span><span>UR5</span><span>Python</span><span>URDF</span></div>
+          <div class="x-links"><a href="projects.html#barista">Details ↗</a></div>
+        </div>
+      </article>
+      <article class="x-feature flip" id="smac" >
+        <div class="x-media"><span class="x-badge">Demo loop</span>
+          <video autoplay muted loop playsinline preload="metadata" poster="media/smac/SMAC_6.0_Image.png"><source src="media/smac/DIAG%20PYRAMID%20DONE%20WOOOOOOOOO.webm" type="video/webm"><source src="media/smac/DIAG%20PYRAMID%20DONE%20WOOOOOOOOO.mp4" type="video/mp4"></video></div>
+        <div class="x-body">
+          <div class="x-kicker">Multi-robot · Swarm · Capstone</div>
+          <h3>SMAC 6.0 — Symbiotic Multi-Agent Construction</h3>
+          <div class="x-sub">WPI MQP · Aug 2024 – May 2025 · led a 6-person team</div>
+          <p>Two 5-DOF “inchworm” robots build structures in tandem using stigmergy: information embedded in the smart blocks drives decentralized decisions with no central controller.</p>
+          
+          <div class="x-stats"><div><div class="x-stat-num">10+</div><div class="x-stat-label">cooperative agents in simulation</div></div><div><div class="x-stat-num">5-DOF</div><div class="x-stat-label">inchworm robots</div></div><div><div class="x-stat-num">6</div><div class="x-stat-label">person team</div></div></div>
+          <div class="x-tags"><span>Python</span><span>ROS 2</span><span>Ursina</span><span>SolidWorks</span></div>
+          <div class="x-links"><a href="projects.html#smac">Details ↗</a></div>
+        </div>
+      </article>
+      <article class="x-feature" id="argus" >
+        <div>
+          <div class="x-media"><span class="x-badge">MATLAB animation</span>
+            <video id="argus-video" autoplay muted loop playsinline preload="metadata" poster="media/argus/argus_rolling_closeup-poster.jpg"><source src="media/argus/argus_rolling_closeup.mp4" type="video/mp4"></video></div>
+          <div class="x-clips" data-clips="argus-video"><button type="button" aria-pressed="true" data-src="media/argus/argus_rolling_closeup.mp4" data-poster="media/argus/argus_rolling_closeup-poster.jpg">Rolling · close-up</button><button type="button" aria-pressed="false" data-src="media/argus/argus_rolling.mp4" data-poster="media/argus/argus_rolling-poster.jpg">Rolling · full path</button></div>
+        </div>
+        <div class="x-body">
+          <div class="x-kicker">Legged robotics · Kinematics · RBE 521</div>
+          <h3>Argus — a 20-legged icosahedral robot</h3>
+          <div class="x-sub">WPI · Jun – Aug 2026 · team of three with Jacob Lambert and Palanivel Sathiya Moorthy</div>
+          <p>A kinematic, dynamic-isotropy, gait, and stability analysis of Argus, a robot with 20 legs arranged on a regular icosahedral frame. The question: how uniformly can it accelerate its body in every direction compared with a quadruped?</p>
+          
+          <div class="x-stats"><div><div class="x-stat-num">0.914</div><div class="x-stat-label">isotropy index, Argus</div></div><div><div class="x-stat-num">0.851</div><div class="x-stat-label">12-leg variant</div></div><div><div class="x-stat-num">0.51</div><div class="x-stat-label">quadruped</div></div></div>
+          <div class="x-tags"><span>Kinematics</span><span>Jacobians</span><span>MATLAB</span><span>Python</span><span>Gait analysis</span></div>
+          <div class="x-links"><a href="projects.html#argus">Details ↗</a></div>
+        </div>
+      </article>
 
-    <!-- SECONDARY PROJECTS -->
-    <div class="home-secondary-grid">
-      <div class="home-secondary-card fade-in">
-        <div class="home-secondary-media">
-          <img src="media/rbe3002/amcl_localization.gif" alt="AMCL localization on TurtleBot3" loading="lazy" class="media-contain">
-        </div>
-        <a class="home-secondary-link" href="projects.html#unified-4">
-          <div class="home-card-kicker">Navigation · SLAM</div>
-          <h4>Autonomous Navigation &amp; SLAM</h4>
-          <p>Full exploration in 8 min — 20% faster than class average. TurtleBot3 · LiDAR.</p>
-        </a>
-      </div>
-      <div class="home-secondary-card fade-in">
-        <div class="home-secondary-media">
-          <iframe src="https://www.youtube.com/embed/ERb21PqIVOI" title="Robotic arm pick-and-place demo" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-        </div>
-        <a class="home-secondary-link" href="projects.html#unified-3">
-          <div class="home-card-kicker">Manipulation · CV</div>
-          <h4>Robotic Arm — Kinematics</h4>
-          <p>98% pick-and-place success with live object tracking. MATLAB · OpenMV.</p>
-        </a>
-      </div>
-      <div class="home-secondary-card fade-in">
-        <div class="home-secondary-media">[ crazyflie demo ]</div>
-        <a class="home-secondary-link" href="projects.html#rbe502">
-          <div class="home-card-kicker">Drone · Control</div>
-          <h4>Crazyflie Quadrotor Control</h4>
-          <p>Lyapunov-validated adaptive flight controllers. Nano-quadrotor.</p>
-        </a>
-      </div>
+    <div class="x-head"><h2>Skills</h2><span>Core toolkit</span></div>
+    <div class="x-skills">
+      <div class="fade-in"><div class="home-skill-label">Robotics &amp; perception</div><div class="home-skill-list">ROS/ROS2 · SLAM · Motion planning · Computer vision · AI-based defect detection · Multi-agent and swarm systems · Legged robotics</div></div>
+      <div class="fade-in"><div class="home-skill-label">Embedded &amp; hardware</div><div class="home-skill-list">RTOS · I2C, SPI, CAN, UART · FPGA (Vivado) · PetaLinux · PLC (ladder logic) · SCADA</div></div>
+      <div class="fade-in"><div class="home-skill-label">Programming</div><div class="home-skill-list">Python · C/C++ · C# · MATLAB · Verilog · SQL</div></div>
+      <div class="fade-in"><div class="home-skill-label">Tools</div><div class="home-skill-list">Git · Linux · SolidWorks · OnShape · Gazebo · PyBullet · Docker · CI/CD</div></div>
     </div>
 
-    <!-- CONDENSED SKILLS -->
-    <div class="home-skills">
-      <div class="fade-in">
-        <div class="home-skill-label">Core</div>
-        <div class="home-skill-list">ROS · C/C++ · Python · Control theory · State estimation</div>
-      </div>
-      <div class="fade-in">
-        <div class="home-skill-label">Embedded</div>
-        <div class="home-skill-list">FPGAs · Verilog · Real-time systems · MQTT · April Tags</div>
-      </div>
-      <div class="fade-in">
-        <div class="home-skill-label">Design</div>
-        <div class="home-skill-list">SolidWorks · OnShape · FEA · Mechanism assembly</div>
-      </div>
-      <div class="fade-in">
-        <div class="home-skill-label">Stack</div>
-        <div class="home-skill-list">TypeScript · Node.js · PostgreSQL · AWS</div>
-      </div>
-    </div>
-
-    <!-- CONTACT STRIP -->
     <div class="contact-strip">
-      <div class="contact-strip-text">Open to full-time roles bridging robotics research and deployable automation.</div>
+      <div class="contact-strip-text">Open to full-time roles in robotics R&amp;D and automation.</div>
       <div class="contact-strip-links">
+        <a href="resume/Tracy_Duchia_Yang_Resume.pdf" target="_blank" rel="noopener">Resume (PDF) ↗</a>
         <a href="mailto:tdyang08@gmail.com">Email ↗</a>
-        <a href="https://github.com/tdyang" target="_blank">GitHub ↗</a>
-        <a href="https://linkedin.com/in/tracy-yang-robotics" target="_blank">LinkedIn ↗</a>
+        <a href="https://github.com/tdyang" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://linkedin.com/in/tracy-yang-robotics" target="_blank" rel="noopener">LinkedIn ↗</a>
       </div>
     </div>
 
+  </div>
   </main>
 
   <footer>

@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light only">
   <title>Projects — Tracy Yang</title>
+  <link rel="stylesheet" href="css/redesign.css" />
   <link rel="stylesheet" href="css/style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
@@ -12,10 +13,11 @@
 <body>
 
   <nav>
+    <a class="nav-name" href="index.html">Tracy Yang</a>
     <ul>
       <li><a href="index.html">Home</a></li>
-      <li><a href="coursework.html">Coursework</a></li>
       <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="coursework.html">Coursework</a></li>
       <li><a href="resume.html">Resume</a></li>
     </ul>
   </nav>
@@ -26,7 +28,7 @@
     <header class="proj-header">
       <div class="eyebrow">Selected work</div>
       <h1>Projects</h1>
-      <p class="proj-lede">Robotics builds spanning swarm coordination, manipulation, navigation, control, and embedded systems.</p>
+      <p class="proj-lede">Thesis hardware, motion planning, manipulation, swarm construction, control, and embedded systems — with simulation footage where I have it.</p>
     </header>
 
     <!-- FILTER BAR -->
@@ -40,87 +42,126 @@
       <button type="button" class="proj-chip" data-filter="full-stack" aria-pressed="false">Full-Stack</button>
     </div>
 
-    <!-- FLAGSHIP HEADER -->
-    <div class="proj-section-head" data-head="flagship">
+    <!-- FEATURED -->
+    <div class="proj-section-head" data-head="feature">
       <div class="proj-head-row">
-        <h2>Flagship</h2>
-        <span class="proj-head-kicker">01 / MQP · 2024–25</span>
+        <h2>Featured</h2>
+        <span class="proj-head-kicker">Thesis · Planning · Manipulation · Swarm</span>
       </div>
     </div>
 
-    <!-- FLAGSHIP: SMAC 6.0 -->
-    <article class="proj-flagship" id="smac" data-card data-group="flagship" data-cat="swarm embedded">
-      <div>
-        <div class="proj-flagship-media-main">
-          <span class="proj-demo-badge">▶ Demo loop</span>
-          <video autoplay muted loop playsinline preload="metadata" poster="media/smac/SMAC_6.0_Image.png">
-            <source src="media/smac/DIAG%20PYRAMID%20DONE%20WOOOOOOOOO.webm" type="video/webm">
-            <source src="media/smac/DIAG%20PYRAMID%20DONE%20WOOOOOOOOO.mp4" type="video/mp4">
-          </video>
+      <article class="x-feature" id="thesis" data-card data-group="feature" data-cat="swarm embedded">
+        <div class="x-media x-art"><span class="x-badge">In progress</span><svg viewBox="0 0 300 170" aria-label="Abstract diagram of connected cubes" role="img">
+  <g stroke="#b8a9d9" stroke-width="2" fill="none" opacity=".8">
+    <path d="M70 55H150M150 55H230M70 115H150M150 115H230M70 55V115M150 55V115M230 55V115"/>
+  </g>
+  <g fill="#ede9f8">
+    <rect x="48" y="33" width="44" height="44" rx="9"/><rect x="128" y="33" width="44" height="44" rx="9" fill="#b8a9d9"/>
+    <rect x="208" y="33" width="44" height="44" rx="9"/><rect x="48" y="93" width="44" height="44" rx="9" fill="#b8a9d9"/>
+    <rect x="128" y="93" width="44" height="44" rx="9" fill="#ede9f8"/><rect x="208" y="93" width="44" height="44" rx="9" fill="#b8a9d9"/>
+  </g>
+  <g fill="#3d2b6e"><circle cx="70" cy="55" r="4"/><circle cx="150" cy="55" r="4"/><circle cx="230" cy="55" r="4"/>
+  <circle cx="70" cy="115" r="4"/><circle cx="150" cy="115" r="4"/><circle cx="230" cy="115" r="4"/></g>
+</svg></div>
+        <div class="x-body">
+          <div class="x-kicker">Master’s thesis · Hardware · Distributed systems</div>
+          <h3>A Tangible Interface for Multi-Human Swarm Construction</h3>
+          <div class="x-sub">WPI · Aug 2026 – present · in progress</div>
+          <p>Sensor-equipped, magnetically connected cubes that people arrange by hand to describe a structure. The cubes sense their neighbors and agree on the shape with no central controller, then hand a 3D block-coordinate list to an unmodified SMAC swarm that builds it.</p>
+          <ul><li>Designed and built the cubes, including custom PCBs, firmware, and a cube-to-cube communication protocol.</li><li>Fully decentralized: it runs correctly with the host laptop unplugged and from any initiating cube.</li><li>Unbuildable shapes are flagged instead of built; evaluating with a simulator and physical prototypes, targeting zero silent errors under fault injection.</li></ul>
+          
+          <div class="x-tags"><span>Custom PCBs</span><span>Embedded firmware</span><span>Distributed protocols</span><span>Fault injection</span></div>
+          <div class="x-links"><span style="color:var(--muted)">Hardware demo video coming soon</span></div>
         </div>
-        <div class="proj-flagship-support">
-          <div class="proj-support-thumb">
-            <img src="media/smac/SMAC_6.0_Image.png" alt="SMAC 6.0 build photo">
-          </div>
-          <a class="proj-support-thumb proj-support-thumb--poster" href="media/smac/SMAC%206.0%20Poster%202025.pdf" target="_blank">
-            <span>Poster</span><span>(PDF) ↗</span>
-          </a>
+      </article>
+      <article class="x-feature flip" id="court-vision" data-card data-group="feature" data-cat="navigation">
+        <div>
+          <div class="x-media"><span class="x-badge">Simulation</span>
+            <video id="cv-video" autoplay muted loop playsinline preload="metadata" poster="media/court-vision/live-poster.jpg"><source src="media/court-vision/court-vision-live.mp4" type="video/mp4"></video></div>
+          <div class="x-clips" data-clips="cv-video"><button type="button" aria-pressed="true" data-src="media/court-vision/court-vision-live.mp4" data-poster="media/court-vision/live-poster.jpg">Live planner · roaming obstacles</button><button type="button" aria-pressed="false" data-src="media/court-vision/court-vision-offline.mp4" data-poster="media/court-vision/offline-poster.jpg">Offline planner · oscillating obstacles</button><button type="button" aria-pressed="false" data-src="media/court-vision/court-vision-hills.mp4" data-poster="media/court-vision/hills-poster.jpg">Live planner · rolling hills</button></div>
         </div>
-      </div>
-      <div class="proj-flagship-text">
-        <div class="proj-kicker">Multi-robot · Swarm · Embedded</div>
-        <h2>SMAC 6.0 — Symbiotic Multi-Agent Construction</h2>
-        <p>Two 5-DOF inchworm robots autonomously pick and place smart blocks to build structures in tandem using stigmergy — information embedded in the blocks themselves drives decentralized decision-making with no central controller.</p>
-        <ul class="proj-bullets">
-          <li>Architected real-time ROS communication protocols, reducing system failures by 25%</li>
-          <li>Built a 3D simulation supporting 10+ cooperative agents with adaptive path planning</li>
-          <li>Designed dynamic trajectory planning and a modular inchworm moveset</li>
-        </ul>
-        <div class="proj-stats">
-          <div><div class="proj-stat-num">25%</div><div class="proj-stat-label">fewer failures</div></div>
-          <div><div class="proj-stat-num">10+</div><div class="proj-stat-label">agents</div></div>
-          <div><div class="proj-stat-num">5</div><div class="proj-stat-label">DOF / arm</div></div>
+        <div class="x-body">
+          <div class="x-kicker">Motion planning · Simulation · RBE 550</div>
+          <h3>Court Vision — a ball-dribbling mobile robot</h3>
+          <div class="x-sub">WPI · Aug – Dec 2026 · with Rudy Arsenault</div>
+          <p>A mobile robot dribbles a ball with a paddle through a 6 × 3 m course of crates, pillars and walls, some of them moving. At every contact the planner chooses where the ball lands next and where the chassis goes, so the ball, arm and chassis all stay clear.</p>
+          <ul><li>Offline planner: space-time hybrid A* for the chassis plus a search over arm angles, proving a run collision-free before it starts.</li><li>Live planner: senses roaming obstacles at every contact, predicts their bounces, and routes with D* Lite and a dynamic-window local planner.</li><li>Experiments cover planner comparison, obstacle density, bounce redirection, robustness, and sloped and rolling terrain.</li></ul>
+          <div class="x-stats"><div><div class="x-stat-num">25 vs 7</div><div class="x-stat-label">of 60 courses solved, with vs without bounce redirection</div></div><div><div class="x-stat-num">27 / 30</div><div class="x-stat-label">courses solved by the live replanner</div></div><div><div class="x-stat-num">119 ms</div><div class="x-stat-label">replan time</div></div></div>
+          <div class="x-tags"><span>Python</span><span>PyBullet</span><span>Hybrid A*</span><span>D* Lite</span><span>Dynamic window</span></div>
+          <div class="x-links"><a href="https://github.com/tdyang/rbe550-term-project" target="_blank" rel="noopener">GitHub ↗</a></div>
         </div>
-        <div class="proj-tags">
-          <span>Python</span><span>ROS</span><span>Ursina</span><span>SolidWorks</span>
+      </article>
+      <article class="x-feature" id="barista" data-card data-group="feature" data-cat="manipulation">
+        <div class="x-media"><span class="x-badge">Simulation · 4× speed</span>
+          <video autoplay muted loop playsinline preload="metadata" poster="media/barista/barista-poster.jpg"><source src="media/barista/barista-demo.mp4" type="video/mp4"></video></div>
+        <div class="x-body">
+          <div class="x-kicker">Manipulation · ROS 2 · Gazebo · RBE 501</div>
+          <h3>Barista Robot — pick, pour, serve</h3>
+          <div class="x-sub">WPI · 2026 · UR5 in simulation</div>
+          <p>A simulated UR5 barista in ROS 2 Jazzy and Gazebo: it picks up a mug, places it on a scale, pours from a pitcher to a target mass, returns the pitcher, and serves the mug. The question: how does a controller cope when the payload loses mass and shifts as it pours?</p>
+          <ul><li>Modeled the arm’s kinematics and dynamics with a time-varying payload and controlled it with payload-aware computed torque.</li><li>Built a liquid simulation coupling slosh and weir outflow to Gazebo through applied wrenches, so the wrist force/torque sensor, joint torques, and a scale all feel the liquid.</li><li>Found and fixed a tip-back planning bug from the recorded data; the remaining limitation is a 63 g (31%) overshoot of the pour target caused by flow during the tip-back.</li></ul>
+          <div class="x-stats"><div><div class="x-stat-num">≤ 2 g</div><div class="x-stat-label">weighing error at every hand-off, wrist sensor and scale</div></div><div><div class="x-stat-num">98%</div><div class="x-stat-label">max reduction in wrist tracking error with the true payload mass</div></div><div><div class="x-stat-num">29.7 g</div><div class="x-stat-label">spill isolated from the sensor difference</div></div></div>
+          <div class="x-tags"><span>ROS 2 Jazzy</span><span>Gazebo</span><span>UR5</span><span>Python</span><span>URDF</span></div>
+          <div class="x-links"><a href="https://github.com/tdyang/rbe501-term-project" target="_blank" rel="noopener">GitHub ↗</a><span style="color:var(--muted)">Demo shown at 4× speed</span></div>
         </div>
-        <div class="proj-links">
-          <a href="https://github.com/SMAC6-0/SMAC6.0" target="_blank">GitHub ↗</a>
-          <a href="https://digital.wpi.edu/pdfviewer/fb494d71x" target="_blank">Full Report ↗</a>
-          <a href="coursework.html#mqp" class="muted-link">Course: MQP ↗</a>
+      </article>
+      <article class="x-feature flip" id="smac" data-card data-group="feature" data-cat="swarm embedded">
+        <div class="x-media"><span class="x-badge">Demo loop</span>
+          <video autoplay muted loop playsinline preload="metadata" poster="media/smac/SMAC_6.0_Image.png"><source src="media/smac/DIAG%20PYRAMID%20DONE%20WOOOOOOOOO.webm" type="video/webm"><source src="media/smac/DIAG%20PYRAMID%20DONE%20WOOOOOOOOO.mp4" type="video/mp4"></video></div>
+        <div class="x-body">
+          <div class="x-kicker">Multi-robot · Swarm · Capstone</div>
+          <h3>SMAC 6.0 — Symbiotic Multi-Agent Construction</h3>
+          <div class="x-sub">WPI MQP · Aug 2024 – May 2025 · led a 6-person team</div>
+          <p>Two 5-DOF “inchworm” robots build structures in tandem using stigmergy: information embedded in the smart blocks drives decentralized decisions with no central controller.</p>
+          <ul><li>Led an 8-month build of a decentralized robotic construction system.</li><li>Built a 3D simulation orchestrating state machines and communication protocols for 10+ cooperative agents.</li><li>Diagnosed and resolved three distributed ROS 2 synchronization failures caused by asynchronous message timing.</li><li>Owned adaptive path planning and decision logic, completing structures autonomously across 10+ agent simulations.</li></ul>
+          <div class="x-stats"><div><div class="x-stat-num">10+</div><div class="x-stat-label">cooperative agents in simulation</div></div><div><div class="x-stat-num">5-DOF</div><div class="x-stat-label">inchworm robots</div></div><div><div class="x-stat-num">6</div><div class="x-stat-label">person team</div></div></div>
+          <div class="x-tags"><span>Python</span><span>ROS 2</span><span>Ursina</span><span>SolidWorks</span></div>
+          <div class="x-links"><a href="https://github.com/SMAC6-0/SMAC6.0" target="_blank" rel="noopener">GitHub ↗</a><a href="https://digital.wpi.edu/pdfviewer/fb494d71x" target="_blank" rel="noopener">Full report ↗</a><a href="media/smac/SMAC%206.0%20Poster%202025.pdf" target="_blank" rel="noopener">Poster (PDF) ↗</a></div>
         </div>
-      </div>
-    </article>
+      </article>
+      <article class="x-feature" id="argus" data-card data-group="feature" data-cat="control">
+        <div>
+          <div class="x-media"><span class="x-badge">MATLAB animation</span>
+            <video id="argus-video" autoplay muted loop playsinline preload="metadata" poster="media/argus/argus_rolling_closeup-poster.jpg"><source src="media/argus/argus_rolling_closeup.mp4" type="video/mp4"></video></div>
+          <div class="x-clips" data-clips="argus-video"><button type="button" aria-pressed="true" data-src="media/argus/argus_rolling_closeup.mp4" data-poster="media/argus/argus_rolling_closeup-poster.jpg">Rolling · close-up</button><button type="button" aria-pressed="false" data-src="media/argus/argus_rolling.mp4" data-poster="media/argus/argus_rolling-poster.jpg">Rolling · full path</button></div>
+        </div>
+        <div class="x-body">
+          <div class="x-kicker">Legged robotics · Kinematics · RBE 521</div>
+          <h3>Argus — a 20-legged icosahedral robot</h3>
+          <div class="x-sub">WPI · Jun – Aug 2026 · team of three with Jacob Lambert and Palanivel Sathiya Moorthy</div>
+          <p>A kinematic, dynamic-isotropy, gait, and stability analysis of Argus, a robot with 20 legs arranged on a regular icosahedral frame. The question: how uniformly can it accelerate its body in every direction compared with a quadruped?</p>
+          <ul><li>Modeled each leg as a one-DOF prismatic joint; derived forward kinematics, the Jacobian, and workspace, plus a body-level stance constraint Jacobian.</li><li>Proved from icosahedral symmetry that the acceleration Gram matrix is a scalar multiple of the identity, and reproduced and extended a published dynamic-isotropy metric.</li><li>Wrote an open-source Python script that reproduces every isotropy result; the animations show the rolling gait.</li></ul>
+          <div class="x-stats"><div><div class="x-stat-num">0.914</div><div class="x-stat-label">isotropy index, Argus</div></div><div><div class="x-stat-num">0.851</div><div class="x-stat-label">12-leg variant</div></div><div><div class="x-stat-num">0.51</div><div class="x-stat-label">quadruped</div></div></div>
+          <div class="x-tags"><span>Kinematics</span><span>Jacobians</span><span>MATLAB</span><span>Python</span><span>Gait analysis</span></div>
+          <div class="x-links"><a href="https://github.com/tdyang/rbe521-legged-project" target="_blank" rel="noopener">GitHub ↗</a><a href="https://github.com/tdyang/rbe521-legged-project/blob/main/report/main.pdf" target="_blank" rel="noopener">Report (PDF) ↗</a><a href="media/argus/isotropy_comparison.png" target="_blank" rel="noopener">Isotropy chart ↗</a></div>
+        </div>
+      </article>
 
     <!-- GRADUATE PROJECTS HEADER -->
     <div class="proj-section-head" data-head="grad">
       <div class="proj-head-row proj-head-row--top">
-        <h2>Graduate projects</h2>
+        <h2>More graduate work</h2>
         <span class="proj-head-kicker">MS · 2025–26</span>
       </div>
     </div>
 
-    <!-- CRAZYFLIE (GRADUATE) -->
-    <div class="proj-grad-card-wrap" id="rbe502" data-card data-group="grad" data-cat="control">
-      <div class="proj-crazyflie">
-        <div class="proj-crazyflie-media">
-          <span class="proj-demo-badge">▶ Flight test</span>
-          <span class="proj-media-placeholder">[ crazyflie trajectory tracking ]</span>
+          <article class="x-feature" id="rbe502" data-card data-group="feature" data-cat="control">
+        <div>
+          <div class="x-media"><span class="x-badge">Simulation</span>
+            <video id="cf-video" autoplay muted loop playsinline preload="metadata" poster="media/crazyflie/circle-poster.jpg"><source src="media/crazyflie/crazyflie-circle.mp4" type="video/mp4"></video></div>
+          <div class="x-clips" data-clips="cf-video"><button type="button" aria-pressed="true" data-src="media/crazyflie/crazyflie-circle.mp4" data-poster="media/crazyflie/circle-poster.jpg">Circle trajectory</button><button type="button" aria-pressed="false" data-src="media/crazyflie/crazyflie-diamond.mp4" data-poster="media/crazyflie/diamond-poster.jpg">Diamond trajectory</button></div>
         </div>
-        <div class="proj-crazyflie-text">
-          <div class="proj-kicker">Drone · Control · RBE 502 — 2025</div>
+        <div class="x-body">
+          <div class="x-kicker">Drone · Control · RBE 502</div>
           <h3>Crazyflie Quadrotor Control</h3>
-          <p>Designed feedback and trajectory-tracking controllers for a nano-quadrotor, applying adaptive strategies to manage flight uncertainty and validating closed-loop stability with <strong>Lyapunov analysis</strong>.</p>
-          <div class="proj-tags">
-            <span>Adaptive Control</span><span>Crazyflie</span><span>Python</span><span>Lyapunov</span>
-          </div>
-          <div class="proj-links">
-            <a href="https://github.com/tdyang/rbe-502-crazyflie-project-tracy" target="_blank">GitHub ↗</a>
-            <a href="coursework.html#rbe502" class="muted-link">Course: RBE 502 ↗</a>
-          </div>
+          <div class="x-sub">WPI · 2025 · simulation and real flights</div>
+          <p>Position control and trajectory tracking for a Crazyflie 2.x nano-quadrotor, built on the gym-pybullet-drones simulator and checked against real flight logs.</p>
+          <ul><li>Implemented the PID position controller and tracked circle and diamond trajectories built from polynomial segments.</li><li>Analyzed tracking error in simulation and compared it with logged flights from the real drone.</li></ul>
+          
+          <div class="x-tags"><span>PID control</span><span>Trajectory generation</span><span>PyBullet</span><span>Python</span><span>Crazyflie</span></div>
+          <div class="x-links"><a href="https://github.com/tdyang/rbe-502-crazyflie-project-tracy" target="_blank" rel="noopener">GitHub ↗</a><a href="media/crazyflie/circle_trajectory_3d.png" target="_blank" rel="noopener">Circle tracking plot ↗</a><a href="media/crazyflie/diamond_trajectory_3d.png" target="_blank" rel="noopener">Diamond tracking plot ↗</a></div>
         </div>
-      </div>
-    </div>
+      </article>
 
     <!-- GRADUATE COURSEWORK LIST -->
     <div class="proj-courselist" data-courselist data-group="grad">
@@ -136,7 +177,7 @@
         <a class="proj-course-code" href="coursework.html#rbe521">RBE 521</a>
         <div>
           <div class="proj-course-title">Legged Robot Design &amp; Simulation</div>
-          <div class="proj-course-desc">Modeled 3D kinematics/dynamics of a multi-legged mechanism; validated gaits against stability criteria.</div>
+          <div class="proj-course-desc">Argus: analysis of a 20-legged icosahedral robot — leg kinematics, stance Jacobian, an icosahedral symmetry proof, and a dynamic isotropy index of 0.914 versus 0.851 (12 legs), 0.577 (6 legs) and 0.51 (quadruped).</div>
         </div>
         <a class="proj-course-link" href="https://github.com/tdyang/rbe521-legged-project" target="_blank">GitHub ↗</a>
       </div>
@@ -159,7 +200,7 @@
         </div>
         <div class="proj-card-meta"><span>Navigation · SLAM</span><span>2023</span></div>
         <h3>Autonomous Navigation &amp; SLAM</h3>
-        <p>Implemented A*, AMCL, and frontier-based exploration to solve the kidnapped-robot problem on TurtleBot3. Full exploration in <strong>8 min — 20% faster</strong> than class average.</p>
+        <p>Implemented A*, AMCL, and frontier-based exploration to solve the kidnapped-robot problem on TurtleBot3. Full exploration of the map in <strong>8 minutes</strong>.</p>
         <div class="proj-card-tags"><span>ROS</span><span>Python</span><span>TurtleBot3</span><span>LiDAR</span></div>
         <div class="proj-card-links"><a href="coursework.html#unified-4" class="muted-link">RBE 3002 ↗</a></div>
       </article>
@@ -170,13 +211,12 @@
         </div>
         <div class="proj-card-meta"><span>Manipulation · CV</span><span>2023</span></div>
         <h3>Robotic Arm — Kinematics &amp; Control</h3>
-        <p>Derived DH parameters and the Jacobian for a 4-DOF arm with a numerical IK solver, plus a vision pipeline hitting <strong>98% pick-and-place success</strong> across 4 color categories.</p>
+        <p>Derived DH parameters and the Jacobian for a 4-DOF arm with a numerical IK solver, plus a vision pipeline that sorts objects across 4 color categories for pick-and-place.</p>
         <div class="proj-card-tags"><span>MATLAB</span><span>OpenMV</span><span>Computer Vision</span></div>
         <div class="proj-card-links"><a href="coursework.html#unified-3" class="muted-link">RBE 3001 ↗</a></div>
       </article>
 
       <article class="proj-grid-card" id="unified-2" data-card data-group="undergrad" data-cat="embedded">
-        <div class="proj-card-media">[ maze run clip ]</div>
         <div class="proj-card-meta"><span>Autonomous · Sensing</span><span>2023</span></div>
         <h3>Maze-Solving Mobile Robot</h3>
         <p>State-machine firmware coordinating <strong>5 sensors</strong> for autonomous maze navigation, with a wireless MQTT stack and April Tag vision for localization.</p>
@@ -202,7 +242,6 @@
       </article>
 
       <article class="proj-grid-card" id="hospital-kiosk" data-card data-group="undergrad" data-cat="full-stack">
-        <div class="proj-card-media">[ kiosk ui / map ]</div>
         <div class="proj-card-meta"><span>Full-Stack · Algorithms</span><span>2024</span></div>
         <h3>Hospital Kiosk Navigation App</h3>
         <p>Pathfinding (A*, BFS, DFS, Dijkstra) and a RESTful service layer for hospital navigation, built with an <strong>11-person Agile team</strong> for Brigham &amp; Women's Hospital.</p>

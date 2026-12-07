@@ -5,67 +5,73 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light only">
   <title>Resume — Tracy Yang</title>
+  <meta name="description" content="Resume of Tracy Duchia Yang, robotics engineer.">
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/redesign.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 </head>
 <body>
-
   <nav>
+    <a class="nav-name" href="index.html">Tracy Yang</a>
     <ul>
       <li><a href="index.html">Home</a></li>
-      <li><a href="coursework.html">Coursework</a></li>
       <li><a href="projects.html">Projects</a></li>
+      <li><a href="coursework.html">Coursework</a></li>
       <li><a href="resume.html" class="active">Resume</a></li>
     </ul>
   </nav>
 
   <main class="res-page">
-
-    <!-- PAGE HEADER -->
     <header class="res-header">
       <div>
         <div class="eyebrow">Resume</div>
         <h1>Experience &amp; education</h1>
-        <p class="res-lede">WPI Robotics Engineering · BS '25 / MS '27 — medical-robotics embedded design, FPGA &amp; CAN-bus systems, and teaching.</p>
+        <p class="res-lede">Robotics engineer · embedded systems, autonomous robotics, and industrial automation · WPI BS '25 / MS '27.</p>
+        <div class="x-actions">
+          <a href="resume/Tracy_Duchia_Yang_Resume.pdf" target="_blank" rel="noopener" class="home-btn home-btn-primary">Open PDF ↗</a>
+          <a href="resume/Tracy_Duchia_Yang_Resume.pdf" download="Tracy_Duchia_Yang_Resume.pdf" class="home-btn home-btn-secondary">Download ↓</a>
+        </div>
       </div>
-      <a href="resume/TYang_Resume_Robotics_Mar_2026.pdf" download class="res-download-btn">Download resume ↓</a>
     </header>
 
-    <!-- EXPERIENCE -->
-    <div class="res-section-head">
-      <div class="res-head-row">
-        <h2>Experience</h2>
-        <span class="res-head-kicker">2024 — 2025</span>
-      </div>
+    <div class="x-pdf">
+      <object data="resume/Tracy_Duchia_Yang_Resume.pdf#view=FitH" type="application/pdf" aria-label="Resume PDF">
+        <div class="x-pdf-fallback">Your browser can't show the PDF here. <a href="resume/Tracy_Duchia_Yang_Resume.pdf" target="_blank" rel="noopener">Open the resume as a PDF ↗</a></div>
+      </object>
     </div>
-    <div class="res-rows">
 
+    <div class="res-section-head"><div class="res-head-row"><h2>Experience</h2><span class="res-head-kicker">2024 — present</span></div></div>
+    <div class="res-rows">
       <div class="res-entry">
+        <div><div class="res-date">Oct 2026 — present</div><div class="res-loc">Flat Rock, NC</div></div>
         <div>
-          <div class="res-date">May 2024 — Nov 2025</div>
-          <div class="res-loc">Hudson, MA</div>
+          <h3>Manufacturing Automation Engineer II</h3>
+          <div class="res-company">Jabil Healthcare</div>
+          <ul class="res-bullets">
+            <li>Trained AI models to detect flashes and drops in molded components for automated visual inspection (AVI), completing quality inspections in <strong>30 minutes</strong> versus two technicians reviewing 30 minutes each</li>
+            <li>Coordinating a 3-robot Autonomous Mobile Robot (AMR) fleet and improving error recovery, targeting 3+ automated recoveries; created program flow charts and standardized program names, variables, and states</li>
+            <li>Supporting planning for a plant expansion to 10+ AMRs transporting WIP and finished goods</li>
+          </ul>
+          <div class="res-tags"><span>AMR fleets</span><span>Machine vision</span><span>PLC</span><span>Automation</span></div>
         </div>
+      </div>
+      <div class="res-entry">
+        <div><div class="res-date">May 2024 — Nov 2025</div><div class="res-loc">Hudson, MA</div></div>
         <div>
           <h3>Embedded Design Engineer</h3>
           <div class="res-company">Meniscense — Medical Robotics Startup</div>
           <ul class="res-bullets">
-            <li>Architected and automated FPGA build pipelines in Linux, Python, and SQL — <strong>reduced development cycles 52%</strong></li>
-            <li>Automated PostgreSQL startup and configuration for real-time medical-instrument data logging</li>
-            <li>Implemented a CAN-bus multi-master control architecture, <strong>cutting sensor acquisition times 27%</strong></li>
-            <li>Re-engineered I2C memory mapping to streamline embedded integration and reduce debugging overhead</li>
+            <li>Automated FPGA build pipelines (Linux, Python) on a custom Zynq motherboard, cutting builds from <strong>5+ hours</strong> with manual intervention to <strong>1–2 hours</strong> with automated reports and robust retry builds</li>
+            <li>Designed firmware and software interfaces (Python, Vivado, PetaLinux) for FPGA-based control boards and multi-axis motor controllers, enabling deterministic SPI/I2C communication with robotic actuators</li>
+            <li>Re-engineered I2C memory mapping architecture, improving embedded system reliability and simplifying integration debugging</li>
+            <li>Designed distributed CAN bus architecture coordinating four robotic axes with deterministic message arbitration</li>
           </ul>
-          <div class="res-tags">
-            <span>Python</span><span>FPGA</span><span>CAN Bus</span><span>I2C</span><span>PostgreSQL</span><span>PetaLinux</span>
-          </div>
+          <div class="res-tags"><span>FPGA</span><span>Python</span><span>CAN Bus</span><span>I2C / SPI</span><span>PetaLinux</span></div>
         </div>
       </div>
-
       <div class="res-entry" style="border-bottom:none;">
-        <div>
-          <div class="res-date">Mar 2024 — May 2024</div>
-          <div class="res-loc">Worcester, MA</div>
-        </div>
+        <div><div class="res-date">Mar 2024 — May 2024</div><div class="res-loc">Worcester, MA</div></div>
         <div>
           <h3>Teaching Assistant</h3>
           <div class="res-company">Electrical &amp; Computer Engineering — WPI</div>
@@ -73,69 +79,38 @@
             <li>Instructed <strong>40+ students</strong> in digital circuit design, state-machine implementation, and Verilog HDL</li>
             <li>Supervised hands-on labs for FPGA-based control-system testing on TI development boards</li>
           </ul>
-          <div class="res-tags">
-            <span>Verilog</span><span>FPGA</span><span>Digital Circuits</span>
-          </div>
         </div>
       </div>
-
     </div>
 
-    <!-- EDUCATION -->
-    <div class="res-section-head">
-      <div class="res-head-row res-head-row--top">
-        <h2>Education</h2>
-        <span class="res-head-kicker">2021 — 2027</span>
-      </div>
-    </div>
+    <div class="res-section-head"><div class="res-head-row res-head-row--top"><h2>Education</h2><span class="res-head-kicker">2021 — 2027</span></div></div>
     <div class="res-rows">
       <div class="res-entry" style="border-bottom:none;">
-        <div>
-          <div class="res-loc">Worcester, MA</div>
-        </div>
+        <div><div class="res-loc">Worcester, MA</div></div>
         <div>
           <h3>Worcester Polytechnic Institute</h3>
           <div class="res-edu-program">Robotics Engineering</div>
-
-          <div class="res-degree-row">
-            <div class="res-degree-title">B.S. Robotics Engineering <span class="res-gpa">· GPA 3.50 / 4.00</span></div>
-            <div class="res-degree-date">May 2025</div>
-          </div>
-          <div class="res-degree-row" style="border-bottom:1px solid var(--border);">
-            <div class="res-degree-title">M.S. Robotics Engineering <span class="res-inprogress">· in progress</span></div>
-            <div class="res-degree-date">Expected May 2027</div>
-          </div>
-
+          <div class="res-degree-row"><div class="res-degree-title">M.S. Robotics Engineering <span class="res-gpa">· GPA 3.46 / 4.00</span> <span class="res-inprogress">· in progress</span></div><div class="res-degree-date">Expected May 2027</div></div>
+          <div class="res-degree-row" style="border-bottom:1px solid var(--border);"><div class="res-degree-title">B.S. Robotics Engineering <span class="res-gpa">· GPA 3.50 / 4.00</span></div><div class="res-degree-date">May 2025</div></div>
           <div class="res-coursework-link"><a href="coursework.html">Full coursework breakdown ↗</a></div>
         </div>
       </div>
     </div>
 
-    <!-- CERTIFICATIONS -->
-    <div class="res-section-head">
-      <div class="res-head-row res-head-row--top">
-        <h2>Certifications</h2>
-        <span class="res-head-kicker">2026</span>
-      </div>
-    </div>
+    <div class="res-section-head"><div class="res-head-row res-head-row--top"><h2>Certifications</h2><span class="res-head-kicker">2026</span></div></div>
     <div class="res-rows">
-      <div class="res-entry" style="border-bottom:none;">
-        <div class="res-date">March 2026</div>
-        <div>
-          <div class="res-cert-title">Modern Robotics: Foundations of Robot Motion</div>
-          <div class="res-cert-issuer">Northwestern University · Coursera</div>
-        </div>
-      </div>
+      <div class="res-entry"><div class="res-date">Nov 2026</div><div><div class="res-cert-title">Six Sigma Yellow Belt</div><div class="res-cert-issuer">NASBA · plus Six Sigma White Belt, Lean Six Sigma, and Process Model Analysis (LinkedIn Learning)</div></div></div>
+      <div class="res-entry"><div class="res-date">Oct – Nov 2026</div><div><div class="res-cert-title">PLC &amp; Industrial Automation</div><div class="res-cert-issuer">Intro to PLC and Industrial Automation, PLC Ladder Logic 1 and 2, PLC Program Flow and Control, SCADA (LinkedIn Learning)</div></div></div>
+      <div class="res-entry" style="border-bottom:none;"><div class="res-date">Mar 2026</div><div><div class="res-cert-title">Modern Robotics, Course 1: Foundations of Robot Motion</div><div class="res-cert-issuer">Northwestern University · Coursera</div></div></div>
     </div>
 
-    <!-- CONTACT STRIP -->
     <div class="contact-strip" style="margin-top:48px;">
-      <div class="contact-strip-text">Open to full-time roles bridging robotics research and deployable automation.</div>
+      <div class="contact-strip-text">Open to full-time roles in robotics R&amp;D and automation.</div>
       <div class="contact-strip-links">
-        <a href="resume/TYang_Resume_Robotics_Mar_2026.pdf" download>Resume ↓</a>
+        <a href="resume/Tracy_Duchia_Yang_Resume.pdf" target="_blank" rel="noopener">Resume (PDF) ↗</a>
         <a href="mailto:tdyang08@gmail.com">Email ↗</a>
-        <a href="https://github.com/tdyang" target="_blank">GitHub ↗</a>
-        <a href="https://linkedin.com/in/tracy-yang-robotics" target="_blank">LinkedIn ↗</a>
+        <a href="https://github.com/tdyang" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://linkedin.com/in/tracy-yang-robotics" target="_blank" rel="noopener">LinkedIn ↗</a>
       </div>
     </div>
 
