@@ -67,6 +67,13 @@ nav { justify-content: space-between; }
 }
 .x-art svg { width: 78%; height: auto; }
 
+/* phone walkthrough video (Tracy Hub side project) */
+.x-side { margin-top: 28px; grid-template-columns: minmax(0, 300px) 1fr; }
+.x-media.x-phone { aspect-ratio: 600 / 1290; border-radius: 18px; }
+.x-media.x-phone video { object-fit: contain; }
+.x-caption { font-size: 12.5px; color: var(--muted); margin-top: 8px; }
+.x-body li strong { font-weight: 500; color: var(--plum); }
+
 /* ── Skills grid ── */
 .x-skills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px 40px; }
 .x-skills .home-skill-label { margin-bottom: 4px; }
@@ -83,6 +90,7 @@ nav { justify-content: space-between; }
   .x-now, .x-skills { grid-template-columns: 1fr; }
   .x-feature, .x-feature.flip { grid-template-columns: 1fr; }
   .x-feature.flip .x-media { order: 0; }
+  .x-side > div:first-child { max-width: 300px; width: 100%; margin: 0 auto; }
   .x-wrap { padding: 0 1.1rem; }
   .x-pdf object, .x-pdf iframe { height: 640px; }
 }
